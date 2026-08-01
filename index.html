@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kavya Labs is India's leading AI research and product suite for low-latency, culturally aligned Indic LLMs and voice translation systems.">
+  <title>Kavya Labs | The Generative AI Platform for Indic Languages</title>
+  
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS Entry -->
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+  <!-- Background Blur Orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <!-- Header Navigation -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="#" class="logo" id="header-logo">
+        <span class="logo-icon">K</span>
+        <span class="logo-text">Kavya <span class="logo-sub">Labs</span></span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-links" id="nav-links">
+        <a href="#playground" class="nav-link">Playground</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#api" class="nav-link">Developer API</a>
+        <a href="#about" class="nav-link">Enterprise</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-primary btn-waitlist-trigger" id="nav-cta-btn">Join Waitlist</button>
+        <button class="mobile-menu-toggle" id="mobile-menu-btn" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Dropdown Nav -->
+  <div class="mobile-nav" id="mobile-nav-panel">
+    <nav class="mobile-nav-links">
+      <a href="#playground" class="mobile-nav-link">Playground</a>
+      <a href="#features" class="mobile-nav-link">Features</a>
+      <a href="#api" class="mobile-nav-link">Developer API</a>
+      <a href="#about" class="mobile-nav-link">Enterprise</a>
+      <button class="btn btn-primary btn-waitlist-trigger w-full">Join Waitlist</button>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-container">
+        
+        <!-- Hero Left Column -->
+        <div class="hero-content">
+          <div class="badge-container">
+            <span class="badge">
+              <span class="badge-dot"></span>
+              Kavya-Indic-1.2-beta now live
+            </span>
+          </div>
+          <h1 class="hero-title">
+            The Generative AI Platform for <span class="gradient-text">Indic Languages</span>
+          </h1>
+          <p class="hero-subtitle">
+            Deploy low-latency, culturally aligned LLMs and voice-to-voice systems built for enterprise customer support, content synthesis, and real-time localization.
+          </p>
+          <div class="hero-ctas">
+            <button class="btn btn-primary btn-waitlist-trigger" id="hero-cta-primary">Join Waitlist</button>
+            <a href="#api" class="btn btn-secondary" id="hero-cta-secondary">Read SDK Docs</a>
+          </div>
+          <div class="hero-trust-metrics">
+            <div class="metric-item">
+              <span class="metric-val" id="metric-latency">&lt;50ms</span>
+              <span class="metric-lbl">Avg Latency</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-val" id="metric-languages">12+</span>
+              <span class="metric-lbl">Indic Languages</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-val" id="metric-accuracy">98.2%</span>
+              <span class="metric-lbl">Contextual Accuracy</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Column (Playground Card) -->
+        <div class="hero-visual" id="playground">
+          <div class="playground-card glow-border">
+            
+            <div class="playground-header">
+              <div class="pg-dots">
+                <span class="pg-dot"></span>
+                <span class="pg-dot"></span>
+                <span class="pg-dot"></span>
+              </div>
+              <div class="pg-status">
+                <span class="status-indicator animate-pulse"></span>
+                <span>Active node: bengaluru-east-1</span>
+              </div>
+            </div>
+
+            <div class="playground-body">
+              <!-- Prompt Selection chips -->
+              <div class="sample-chips-label">Sample Prompts:</div>
+              <div class="sample-prompts">
+                <button class="sample-chip active" data-prompt="We are launching our AI demo in Bengaluru next week! Please send the invitation to all seed investors.">🚀 Investor Launch</button>
+                <button class="sample-chip" data-prompt="Welcome to Kavya Labs support. How can I help you set up API keys for your mobile application?">🔑 Dev Support</button>
+                <button class="sample-chip" data-prompt="Your parcel is delayed at the central warehouse due to heavy monsoon rains in Karnataka. It will arrive shortly.">📦 Delivery Status</button>
+              </div>
+
+              <!-- Input Area -->
+              <div class="playground-input-group">
+                <label class="pg-label">Source Text (English)</label>
+                <textarea id="playground-input" class="playground-textarea" placeholder="Type custom English text here..."></textarea>
+              </div>
+
+              <!-- Language Chip Selector -->
+              <div class="language-selection">
+                <label class="pg-label">Target Indian Language</label>
+                <div class="lang-chips">
+                  <button class="lang-chip active" data-lang="hi" data-label="Hindi">Hindi <span class="lang-native">हिंदी</span></button>
+                  <button class="lang-chip" data-lang="kn" data-label="Kannada">Kannada <span class="lang-native">ಕನ್ನಡ</span></button>
+                  <button class="lang-chip" data-lang="ta" data-label="Tamil">Tamil <span class="lang-native">தமிழ்</span></button>
+                  <button class="lang-chip" data-lang="te" data-label="Telugu">Telugu <span class="lang-native">తెలుగు</span></button>
+                  <button class="lang-chip" data-lang="mr" data-label="Marathi">Marathi <span class="lang-native">मराठी</span></button>
+                  <button class="lang-chip" data-lang="bn" data-label="Bengali">Bengali <span class="lang-native">বাংলা</span></button>
+                </div>
+              </div>
+
+              <!-- Submit and Action row -->
+              <div class="playground-actions">
+                <button class="btn btn-action" id="translate-btn">
+                  <span>Synthesize Translation</span>
+                  <svg class="icon-sparkle" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2L14.7 9.3L22 12L14.7 14.7L12 22L9.3 14.7L2 12L9.3 9.3L12 2Z"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <!-- Output Box -->
+              <div class="playground-output-group">
+                <div class="pg-output-header">
+                  <span class="pg-label">Kavya-Indic Translation</span>
+                  <div class="telemetry-pill">
+                    <span id="telemetry-latency">Latency: 22ms</span> | <span id="telemetry-speed">115 tok/s</span>
+                  </div>
+                </div>
+                <div class="playground-output-container">
+                  <div id="playground-output" class="output-text">We are launching our AI demo in Bengaluru next week! Please send the invitation to all seed investors.</div>
+                  <div id="playground-output-translation" class="output-text-translation">हम अगले हफ्ते बेंगलुरु में अपने एआई डेमो का शुभारंभ कर रहे हैं! कृपया सभी सीड निवेशकों को निमंत्रण भेजें।</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="playground-footer">
+              <div class="model-meta">
+                <span class="meta-label">Model:</span>
+                <span class="meta-value">kavya-indic-v1.2 (FP16 quantized)</span>
+              </div>
+              <div class="model-meta">
+                <span class="meta-label">Accuracy Score:</span>
+                <span class="meta-value text-emerald">99.4%</span>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+      <div class="section-header">
+        <h2 class="section-title">Engineered for India's Digital Landscape</h2>
+        <p class="section-subtitle">A translation engine built from scratch to preserve regional context, accents, and local vernaculars.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+              <path d="M12 6v6l4 2"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Sub-50ms Latency</h3>
+          <p class="feature-description">Deployed across localized edge networks in major metro regions for instant customer chat responses and IVR speech pipeline integrations.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Vernacular & Dialect Alignment</h3>
+          <p class="feature-description">Trained to understand local context, idioms, and code-mixed formats (like Hinglish, Kanglish, and Tanglish) natively.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+              <path d="M19 10v1a7 7 0 0 1-14 0v-1M12 19v4M8 23h8"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Dynamic Speech Synthesis</h3>
+          <p class="feature-description">Seamless text-to-speech models that synthesize warm, lifelike accents reflecting regional pronunciations across 12+ states.</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+              <polyline points="2 17 12 22 22 17"/>
+              <polyline points="2 12 12 17 22 12"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Enterprise Security First</h3>
+          <p class="feature-description">On-premise deployment nodes or dedicated cloud sub-clusters. End-to-end encryption compliant with DPDP guidelines.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Developer Section -->
+    <section class="developer-section" id="api">
+      <div class="dev-container">
+        
+        <!-- Dev Content -->
+        <div class="dev-info">
+          <div class="badge-container">
+            <span class="badge border-cyan">
+              Developer-First APIs
+            </span>
+          </div>
+          <h2 class="section-title">Integrate with Three Lines of Code</h2>
+          <p class="section-subtitle text-left">
+            Kavya Labs provides native SDKs and flexible RESTful webhooks to bring Indic translations into your core codebase within minutes.
+          </p>
+
+          <ul class="dev-features-list">
+            <li>
+              <span class="icon-bullet">✓</span>
+              <span>Fully typed Python and Node.js SDK libraries</span>
+            </li>
+            <li>
+              <span class="icon-bullet">✓</span>
+              <span>Auto-detect source language with high-precision confidence score</span>
+            </li>
+            <li>
+              <span class="icon-bullet">✓</span>
+              <span>Websocket support for continuous real-time audio streams</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Dev Code Widget -->
+        <div class="dev-code-container">
+          <div class="code-terminal glow-border">
+            <div class="terminal-header">
+              <div class="terminal-tabs">
+                <button class="terminal-tab active" data-lang="python">kavya.py</button>
+                <button class="terminal-tab" data-lang="javascript">kavya.js</button>
+                <button class="terminal-tab" data-lang="curl">cURL</button>
+              </div>
+              <button class="btn-copy" id="btn-copy-code" aria-label="Copy code">
+                Copy
+              </button>
+            </div>
+            
+            <div class="terminal-content">
+              <!-- Python Code Block -->
+              <pre class="code-block active" id="code-python"><code><span class="c-keyword">import</span> kavya_labs
+
+<span class="c-comment"># Initialize client with API key</span>
+client = kavya_labs.<span class="c-func">Client</span>(api_key=<span class="c-string">"kl_live_92a7f8b9"</span>)
+
+<span class="c-comment"># Stream translation with low latency</span>
+response = client.translation.<span class="c-func">create</span>(
+    text=<span class="c-string">"Welcome to Bengaluru!"</span>,
+    target_language=<span class="c-string">"kn"</span>, <span class="c-comment"># Kannada</span>
+    speed_mode=<span class="c-keyword">True</span>
+)
+
+<span class="c-func">print</span>(f<span class="c-string">"Translated: {response.translated_text}"</span>)
+<span class="c-func">print</span>(f<span class="c-string">"Latency: {response.metrics.latency_ms}ms"</span>)</code></pre>
+
+              <!-- JavaScript Code Block -->
+              <pre class="code-block" id="code-javascript"><code><span class="c-keyword">import</span> { KavyaClient } <span class="c-keyword">from</span> <span class="c-string">'@kavya-labs/sdk'</span>;
+
+<span class="c-comment">// Initialize client with API key</span>
+<span class="c-keyword">const</span> client = <span class="c-keyword">new</span> <span class="c-func">KavyaClient</span>({ apiKey: <span class="c-string">'kl_live_92a7f8b9'</span> });
+
+<span class="c-comment">// Request real-time translation</span>
+<span class="c-keyword">const</span> response = <span class="c-keyword">await</span> client.translation.<span class="c-func">translate</span>({
+  text: <span class="c-string">'Welcome to Bengaluru!'</span>,
+  targetLanguage: <span class="c-string">'kn'</span>, <span class="c-comment">// Kannada</span>
+  optimizeLatency: <span class="c-keyword">true</span>
+});
+
+console.<span class="c-func">log</span>(<span class="c-string">`Translated: ${response.text}`</span>);</code></pre>
+
+              <!-- cURL Code Block -->
+              <pre class="code-block" id="code-curl"><code>curl -X POST https://api.kavyalabs.ai/v1/translate \
+  -H <span class="c-string">"Authorization: Bearer kl_live_92a7f8b9"</span> \
+  -H <span class="c-string">"Content-Type: application/json"</span> \
+  -d '{
+    <span class="c-string">"text"</span>: <span class="c-string">"Welcome to Bengaluru!"</span>,
+    <span class="c-string">"target_language"</span>: <span class="c-string">"kn"</span>
+  }'</code></pre>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Call To Action (Waitlist Form) -->
+    <section class="cta-section">
+      <div class="cta-content glow-border">
+        <h2>Accelerate Your Product's Local Impact</h2>
+        <p>Join our private beta pool and receive 1,000,000 free tokens for test models. Empower India's user base with native AI.</p>
+        
+        <form class="waitlist-form" id="waitlist-form-main">
+          <div class="form-group">
+            <input type="email" id="waitlist-email" placeholder="Enter your business email" required>
+            <button type="submit" class="btn btn-primary">Reserve Spot</button>
+          </div>
+          <span class="form-feedback" id="form-feedback-msg"></span>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer" id="about">
+    <div class="footer-container">
+      
+      <!-- Footer Company Info -->
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-icon">K</span>
+          <span class="logo-text">Kavya <span class="logo-sub">Labs</span></span>
+        </a>
+        <p class="brand-desc">
+          Building state-of-the-art, low-latency Generative AI models engineered for Indian languages, vernacular contexts, and regional accents.
+        </p>
+        <div class="socials">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="GitHub">git</a>
+        </div>
+      </div>
+
+      <!-- Links Grid -->
+      <div class="footer-links-grid">
+        <div class="footer-link-col">
+          <h4>Models</h4>
+          <a href="#playground">Kavya-Indic-1.2</a>
+          <a href="#playground">Voice-Native LLM</a>
+          <a href="#playground">Accent Translation</a>
+          <a href="#playground">Pricing Plans</a>
+        </div>
+
+        <div class="footer-link-col">
+          <h4>Resources</h4>
+          <a href="#api">Developer Documentation</a>
+          <a href="#api">API Reference</a>
+          <a href="#api">SDK Github</a>
+          <a href="#">Status Page</a>
+        </div>
+
+        <div class="footer-link-col">
+          <h4>Company</h4>
+          <a href="#">About Team</a>
+          <a href="#">Contact Us</a>
+          <a href="#">Careers <span class="hiring-badge">We're hiring</span></a>
+          <a href="#">Press Kit</a>
+        </div>
+
+        <div class="footer-link-col">
+          <h4>Bengaluru Head Office</h4>
+          <address>
+            Kavya Labs AI Private Limited<br>
+            4th Floor, 80 Feet Road,<br>
+            Indiranagar, Bengaluru,<br>
+            Karnataka 560038, India
+          </address>
+          <a href="mailto:hello@kavyalabs.ai" class="email-link">hello@kavyalabs.ai</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright and Subbar -->
+    <div class="footer-sub">
+      <div class="sub-container">
+        <span>© 2026 Kavya Labs AI Private Limited. All rights reserved.</span>
+        <div class="sub-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Security Compliance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Waitlist Dialog / Modal -->
+  <div class="modal-backdrop" id="waitlist-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close-btn" aria-label="Close modal">&times;</button>
+      <h3 class="modal-title">Join Kavya Labs Waitlist</h3>
+      <p class="modal-subtitle">Reserve your access to our private beta API nodes and native developer SDKs.</p>
+      
+      <form class="modal-form" id="waitlist-form-modal">
+        <div class="input-field">
+          <label for="modal-name">Full Name</label>
+          <input type="text" id="modal-name" placeholder="Rohan Mehta" required>
+        </div>
+        <div class="input-field">
+          <label for="modal-email">Work Email</label>
+          <input type="email" id="modal-email" placeholder="rohan@kavyalabs.ai" required>
+        </div>
+        <div class="input-field">
+          <label for="modal-company">Company / Project Name</label>
+          <input type="text" id="modal-company" placeholder="Kavya Labs" required>
+        </div>
+        <div class="input-field">
+          <label for="modal-usecase">Primary Use Case</label>
+          <select id="modal-usecase">
+            <option value="translation">Indic Translation & Localization</option>
+            <option value="voice">Real-time Voice/IVR Assistant</option>
+            <option value="generative">Multilingual Content Generation</option>
+            <option value="research">Academic / Research API</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary w-full mt-4">Submit Application</button>
+        <span class="form-feedback text-center mt-2" id="modal-feedback-msg"></span>
+      </form>
+    </div>
+  </div>
+
+  <!-- Main JavaScript Entry -->
+  <script type="module" src="./index.js"></script>
+</body>
+</html>
